@@ -1,2 +1,1 @@
-# yaradici-qrup-2
-Bizim uumumi qrup repomuz
+icerisinde 10  fact var stoine haqqinda
